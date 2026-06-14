@@ -104,8 +104,16 @@
   <p>If you choose to sign in with Google, Google provides your name and email address from your Google account.<br />
   <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
 
-  <h3>Anthropic Claude API <em>(Premium feature)</em></h3>
-  <p>PawsScript Premium includes a Cloud AI parsing option for scanning prescriptions. When this mode is selected, the text extracted from your scanned document is sent to Anthropic's Claude API for processing. <strong>This feature is optional</strong> — free users and premium users who select "Local" or "On-Device AI" parsing do not send any data to Anthropic.<br />
+  <h3>Anthropic Claude AI <em>(Premium feature — requires your consent)</em></h3>
+  <p>PawsScript Premium includes AI-powered scanning for prescriptions and vaccine cards. When this option is used, PawsScript sends data to <strong>Anthropic, Inc.</strong> (a third-party AI company based in the United States) via the Claude API.</p>
+  <ul>
+    <li><strong>What is sent:</strong> The photo or image of your pet's prescription or vaccine card, or the text extracted from that image (depending on the scanning mode selected).</li>
+    <li><strong>Who receives it:</strong> Anthropic, Inc., the provider of the Claude AI service.</li>
+    <li><strong>How it is used:</strong> Claude processes the image or text solely to extract structured information (medication names, dosages, vaccine dates) and returns that data to PawsScript. Anthropic does not store the image beyond the duration of the API request, and the data is not used to train Anthropic's models without your separate consent to Anthropic.</li>
+    <li><strong>Your permission:</strong> PawsScript will ask for your explicit consent before sending any data to Anthropic. You may decline, in which case local on-device scanning will be used instead.</li>
+    <li><strong>This feature is optional:</strong> Free users and Premium users who use "Local" or "Apple Intelligence" scanning never send any data to Anthropic.</li>
+  </ul>
+  <p>Anthropic's privacy practices provide equivalent protection for your data. Review them at:<br />
   <a href="https://www.anthropic.com/privacy">Anthropic Privacy Policy</a></p>
 
   <h3>Apple Vision Framework</h3>
